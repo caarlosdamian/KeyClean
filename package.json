@@ -1,0 +1,22 @@
+{
+  "name": "keyboard-cleaning-mode",
+  "version": "1.0.0",
+  "description": "Temporarily disable the keyboard on macOS/Windows so you can clean it safely.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.cleaning.keyboard",
+    "productName": "Keyboard Cleaning Mode",
+    "mac": { "target": "dmg", "category": "public.app-category.utilities" },
+    "win": { "target": "nsis" }
+  }
+}
